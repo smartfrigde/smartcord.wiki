@@ -1,9 +1,9 @@
 ## A list of error messages and possible fixes
 
-<details><summary>Failed to download ED files</summary>
+<details><summary>Failed to download SC files</summary>
 <p>
 
-Try disabling your anti-virus and make sure you're using the installer from either GitHub or the [EnhancedDiscord website](https://enhanceddiscord.com/).
+Try disabling your anti-virus.
 
 </p>
 </details>
