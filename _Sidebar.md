@@ -1,0 +1,2 @@
+* **[Support Discord server](https://discord.gg/F25bc4RYDt)**  
+ <a href="https://discord.gg/F25bc4RYDt"><img src="https://discordapp.com/api/guilds/820732039253852171/embed.png" alt="Discord server" /></a>
