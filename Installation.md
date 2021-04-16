@@ -6,8 +6,7 @@ Grab the newest installer from [here](https://github.com/smartfrigde/smartcord/r
 
 If you're having errors (especially related to `InteropServices`), you may need to download [.NET Framework 4.7.1](https://www.microsoft.com/en-us/download/details.aspx?id=56116).
 
-If you're on Linux or MacOS consider using [Cr3atable/LinuxED](https://github.com/Cr3atable/LinuxED) that is specifically made for Unix and replace the files with SmartCord ones.  
-LinuxED is unaffiliated with SmartCord so please do not request support for this script in an issue and don't spam author repo with issues on SmartCord related stuff since it wasn't meant for it.
+If you're on Linux or MacOS consider using [LinuxSC](https://github.com/smartfrigde/LinuxSC) that is specifically made for Unix.
 
 # Installing the hard way
 
