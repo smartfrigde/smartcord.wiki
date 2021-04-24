@@ -1,14 +1,44 @@
 # Installing the easy way
 
-*Currently, only Windows and Ubuntu 18.04+ are supported for the new installer, due to lack of devices to compile on*
+If you want to install SmartCord you should use [GooseUpdate](https://updates.goosemod.com/#install). It's a installer made by Ducko GooseMod Developer which allows you to install SmartCord alongside GooseMod!  
 
-Grab the newest installer from [here](https://github.com/smartfrigde/smartcord/releases/download/1.6/SmartCord.exe).
+## Manual (GooseUpdate)
+1. Find your Discord user data directory:<br>`<channel>` refers to the Discord version channel (Stable, Canary, PTB, Development) you want to mod. Stable has no suffix.
+    - For Linux: `~/.config/discord<channel>/`
+    - For Windows: `%appdata%\discord<channel>\`
+    - For Mac: `~/Library/Application Support/discord<channel>/`
+2. There should be a `settings.json`, add the following lines after the first line of the contents (below the `{`):
+```json
+  "UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord",
+  "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord/",
+```
+3. Restart Discord by quitting via the system tray icon, then opening it again.
 
-If you're having errors (especially related to `InteropServices`), you may need to download [.NET Framework 4.7.1](https://www.microsoft.com/en-us/download/details.aspx?id=56116).
+SmartCord should now be installed! If you have any issues you can get help in the help channel of the Discord.
 
-If you're on Linux or MacOS consider using [LinuxSC](https://github.com/smartfrigde/LinuxSC) that is specifically made for Unix.
+### Troubleshooting
 
-# Installing the hard way
+1. Make sure your `settings.json` is formatted correctly, here is an example of what the full contents of a file should look like:
+```json
+{
+  "UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord",
+  "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord/",
+  "BACKGROUND_COLOR": "#202225",
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": false,
+  "WINDOW_BOUNDS": {
+    "x": 2,
+    "y": 22,
+    "width": 1596,
+    "height": 876
+  }
+}
+```
+2. Make sure your update endpoints are correct, common mistakes:
+ - `UPDATE_ENDPOINT` should **not** end with a `/`
+ - `NEW_UPDATE_ENDPOINT` **should** end with a `/`
+
+# Manual Installation (alternative)
 
 #### Recommended for people that have trouble with the installers or really like wasting time.
 
@@ -34,3 +64,8 @@ If you're on Linux or MacOS consider using [LinuxSC](https://github.com/smartfri
 5. Create `config.json` in your SC folder and set its contents to `{}`.
 
 6. Restart your Discord client and installation should be complete.
+
+# Old Installers
+Here are the links to old installers that were based on ED ones:  
+[LinuxSC](https://github.com/smartfrigde/LinuxSC)  
+[Windows](https://github.com/smartfrigde/smartcord/releases/download/1.7/installer.exe)  
