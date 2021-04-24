@@ -3,7 +3,7 @@
 <details><summary>Where does SmartCord get installed?</summary>
 <p>
 
-It installs in the `SmartCord` folder where you run the executable. You should make sure that you run it from a location you want to use, and avoid launching it from the Downloads bar on Chrome, Windows searches, etc. Just finding and running it from the folder will help avoid issues.
+If you don't know where your current installation is, go to **User Settings** > SmartCord > **Plugins** and click the `Open Plugins Directory` button. The folder containing that plugins folder is where SC is installed.
 
 </p>
 </details>
@@ -19,7 +19,7 @@ Please see [the troubleshooting wiki page](./troubleshooting).
 <details><summary>How do I uninstall SmartCord?</summary>
 <p>
 
-Run the executable where you installed SmartCord and click uninstall. You can choose whether or not you want to keep the folder with your settings.
+Remove endpoints in settings.json, tl;dr do steps in [Installation](./Installation) but reversed.
 
 If you don't know where your current installation is, go to **User Settings** > SmartCord > **Plugins** and click the `Open Plugins Directory` button. The folder containing that plugins folder is where SC is installed.
 
