@@ -66,6 +66,6 @@ SmartCord should now be installed! If you have any issues you can get help in th
 6. Restart your Discord client and installation should be complete.
 
 # Old Installers
-Here are the links to old installers that were based on ED ones:  
+Here are the links to old installers (probably broken) that were based on ED ones:  
 [LinuxSC](https://github.com/smartfrigde/LinuxSC)  
 [Windows](https://github.com/smartfrigde/smartcord/releases/download/1.7/installer.exe)  
