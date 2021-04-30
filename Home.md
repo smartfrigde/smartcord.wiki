@@ -4,7 +4,7 @@ Here you can find a collection of instructions and resources.
 
 - ## Installation
   - [GooseUpdate (Recommended)](./Installation#gooseupdate-recommended)
-  - [Manual Installation](.Installation#manual-installation-alternative)
+  - [Manual Installation](./Installation#manual-installation-alternative)
 - ### [FAQ](./FAQ)
 - ### Plugins
   - [SmartCord Plugins (and more)](./plugins)
