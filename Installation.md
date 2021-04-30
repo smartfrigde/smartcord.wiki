@@ -2,7 +2,7 @@
 
 If you want to install SmartCord you should use [GooseUpdate](https://updates.goosemod.com/#install). It's a installer made by Ducko GooseMod Developer which allows you to install SmartCord alongside GooseMod!  
 
-## Manual (GooseUpdate)
+## GooseUpdate (Recommended)
 1. Find your Discord user data directory:<br>`<channel>` refers to the Discord version channel (Stable, Canary, PTB, Development) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<channel>/`
     - For Windows: `%appdata%\discord<channel>\`
