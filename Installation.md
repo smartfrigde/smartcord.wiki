@@ -8,14 +8,14 @@
 2. There should be a `settings.json`, add the following lines after the first line of the contents (below the `{`):
 ### SmartCord Standalone
 > ```json
-  "UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord",
-  "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord/",
-```
+>   "UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord",
+>   "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord/",
+> ```
 ### SmartCord + GooseMod
 > ```json
-  "UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord",
-  "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord/",
-```
+>   "UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord",
+>   "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord/",
+> ```
 3. Restart Discord by quitting via the system tray icon, then opening it again.
 
 SmartCord should now be installed! If you have any issues you can get help in the help channel of the Discord.
