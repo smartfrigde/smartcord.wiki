@@ -1,16 +1,20 @@
 # Installing the easy way
 
-If you want to install SmartCord you should use [GooseUpdate](https://updates.goosemod.com/#install). It's a installer made by Ducko GooseMod Developer which allows you to install SmartCord alongside GooseMod!  
-
-## GooseUpdate (Recommended)
+## [GooseUpdate](https://updates.goosemod.com/#install) (Recommended)
 1. Find your Discord user data directory:<br>`<channel>` refers to the Discord version channel (Stable, Canary, PTB, Development) you want to mod. Stable has no suffix.
     - For Linux: `~/.config/discord<channel>/`
     - For Windows: `%appdata%\discord<channel>\`
     - For Mac: `~/Library/Application Support/discord<channel>/`
 2. There should be a `settings.json`, add the following lines after the first line of the contents (below the `{`):
-```json
+### SmartCord Standalone
+> ```json
   "UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord",
   "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord/",
+```
+### SmartCord + GooseMod
+> ```json
+  "UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord",
+  "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord/",
 ```
 3. Restart Discord by quitting via the system tray icon, then opening it again.
 
@@ -43,8 +47,3 @@ SmartCord should now be installed! If you have any issues you can get help in th
 5. Create `config.json` in your SC folder and set its contents to `{}`.
 
 6. Restart your Discord client and installation should be complete.
-
-# Old Installers
-Here are the links to old installers (probably broken) that were based on ED ones:  
-[LinuxSC](https://github.com/smartfrigde/LinuxSC)  
-[Windows](https://github.com/smartfrigde/smartcord/releases/download/1.7/installer.exe)  
