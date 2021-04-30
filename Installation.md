@@ -13,8 +13,8 @@
 > ```
 ### SmartCord + GooseMod
 > ```json
->   "UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord",
->   "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/goosemod+smartcord/",
+>   "UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord+goosemod",
+>   "NEW_UPDATE_ENDPOINT": "https://updates.goosemod.com/smartcord+goosemod/",
 > ```
 3. Restart Discord by quitting via the system tray icon, then opening it again.
 
